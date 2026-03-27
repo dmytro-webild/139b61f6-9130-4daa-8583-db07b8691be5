@@ -33,7 +33,7 @@ export default function LandingPage() {
               { name: "Pricing", id: "#pricing" },
               { name: "Contact", id: "#contact" }
             ]}
-            brandName="EditPro"
+            brandName="ONAXEMEDIA.IN "
           />
         </div>
 
